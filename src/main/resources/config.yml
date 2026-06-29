@@ -1,0 +1,29 @@
+# CodeReward 配置文件
+
+# Vault 经济系统（默认关闭）
+vault:
+  enabled: false
+
+# 兑换码前缀
+code_prefix: "&e兑换码: &6"
+
+reward:
+  # 金币奖励（需要 vault.enabled = true）
+  money:
+    enabled: false
+    amount: 100.0
+
+  # 物品奖励（默认开启）
+  items:
+    enabled: true
+    material: "DIAMOND"
+    amount: 5
+    display_name: "钻石"
+
+  # 额外指令
+  commands:
+    enabled: false
+    list:
+      - "say %player% 兑换了礼包！"
+
+  success_message: "&a恭喜你成功兑换了礼包！"
